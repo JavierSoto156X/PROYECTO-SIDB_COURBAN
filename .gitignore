@@ -1,0 +1,26 @@
+# Git / OS
+.git/
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos o de intercambio
+*.zip
+*.rar
+
+# Excels reales de importación / credenciales
+*.xls
+*.xlsx
+!PROYECTO-CC-COURBAN/vendor/phpoffice/phpspreadsheet/src/PhpSpreadsheet/Calculation/locale/Translations.xlsx
+
+# Backups SQL con datos reales
+*.sql
+!PROYECTO-CC-COURBAN/SQL/*.sql
+
+# Importaciones reales generadas por el sistema
+PROYECTO-CC-COURBAN/uploads/importaciones_it/*
+!PROYECTO-CC-COURBAN/uploads/importaciones_it/.gitkeep
+PROYECTO-CC-COURBAN/PHP/uploads_fichas/*
+!PROYECTO-CC-COURBAN/PHP/uploads_fichas/.gitkeep
+
+# Configuración local sensible
+.env
